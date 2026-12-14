@@ -45,7 +45,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Dépôt Git créé et partagé avec l'enseignant | Fenohasina | En cours | Colaboration Manao erreur 404 |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | Fenohasina | En cours | Colaboration Manao erreur 404 et ca a prit du temps|
 | [] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
