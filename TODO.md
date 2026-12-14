@@ -58,7 +58,7 @@
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |Fiarovana| Fait | |
 | [X] | Modèle conceptuel de données (MCD) dessiné |Fiarovana | Fait | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
+| [x] | Modèle logique de données (MLD) rédigé |Fiarovana | Fait | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
