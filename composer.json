@@ -1,0 +1,12 @@
+{
+    "name": "demo/flight-mysql",
+    "authors": [
+        {
+            "name": "Aina",
+            "email": "arotsihai@gmail.com"
+        }
+    ],
+    "require": {
+        "flightphp/core": "^3.0"
+    }
+}
