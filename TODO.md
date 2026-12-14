@@ -45,10 +45,10 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Dépôt Git créé et partagé avec l'enseignant | ETU004762 | En cours | Colaboration Manao erreur 404 |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | ETU004762 | Fait | Colaboration Manao erreur 404 |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |ETU004970 | Fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |ETU004970 | Fait | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [x] | Connexion à la base configurée et testée | ETU004762 | Fait | Pas encore habituée |
 | [x] | Répartition des tâches entre les deux membres du binôme |ETU004970  et ETU004762| Fait | |
 | [x] | Lecture complète du sujet et liste des questions au besoin | ETU004970  et ETU004762| Fait | |
 
